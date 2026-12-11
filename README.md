@@ -87,14 +87,6 @@ const federico = {
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=FedeCodeLab&theme=tokyonight&hide_border=true&layout=compact&langs_count=8&locale=es" alt="Top Languages" />
-</div>
-
----
-
 ## 💡 Lo que me motiva
 
 > 
