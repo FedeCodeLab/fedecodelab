@@ -18,7 +18,7 @@
 ```ts
 const federico = {
   role: ["🚀 Fullstack Developer", "💻 Frontend Developer Ssr", "⚛️ React Developer"],
-  age: "26",
+  age: "27",
   experience: "2 años",
   location: "La Rioja, Argentina 🇦🇷",
   currentlyLearning: ["🐍 Python", "🤖 Machine Learning", "💬 Chatbot Dev", "📱 React Native"],
