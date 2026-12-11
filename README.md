@@ -21,7 +21,7 @@ const federico = {
   age: "27",
   experience: "2 años",
   location: "La Rioja, Argentina 🇦🇷",
-  currentlyLearning: ["🐍 Python", "🤖 Machine Learning", "💬 Chatbot Dev", "📱 React Native"],
+  currentlyLearning: ["🐍 Python", "🤖 Machine Learning", "📱 React Native"],
   passions: ["✨ Clean Code", "🎨 UI/UX", "⚡ Performance"],
   funFact: "Transformo café en código ☕→💻"
 };
